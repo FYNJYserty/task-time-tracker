@@ -1,0 +1,6 @@
+GRANT ALL ON DATABASE tasktracker TO task_user;
+GRANT ALL ON SCHEMA public TO task_user;
+GRANT ALL ON ALL TABLES IN SCHEMA public TO task_user;
+GRANT USAGE, SELECT ON ALL SEQUENCES IN SCHEMA public TO task_user;
+
+ALTER USER task_user WITH PASSWORD 'UserPassword12345';
